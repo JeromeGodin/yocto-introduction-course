@@ -18,9 +18,9 @@ This was expected, but still necessary. Since I went through this assignment on 
 - Downloaded the Bootlin toolchain
 - Added the Bootlin toolchain to the shell's PATH envrionment variable
 
-Once this was done, running `nix develop` in the nix directory spawns the dev shell and allows me to work in a environment built for the assignment. See [flake.nix](../nix/flake.nix).
+Once this was done, running `nix develop` in the nix directory spawns the dev shell and allows me to work in an environment built for the assignment. See [flake.nix](../nix/flake.nix).
 
-### Unclear dileverable structure
+### Unclear deliverable structure
 Although the teachers did briefly talk about it, many things remain unclear on how to structure the deliverables given that they will be reviewed by an automated system:
 - What tag is expected?
 - Does the repo need to have a certain structure? (e.g. completely flat with all files at the repo's root)
